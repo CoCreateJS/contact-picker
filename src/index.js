@@ -1,5 +1,6 @@
 import Actions from "@cocreate/actions";
-import { render } from "@cocreate/render";
+import { queryElements } from "@cocreate/utils";
+import "@cocreate/render";
 
 const initializedElements = new WeakSet();
 
@@ -57,7 +58,8 @@ function setContacts(element, contacts) {
     if (!Array.isArray(contacts)) contacts = contacts == null ? [] : [contacts];
 
     element.contacts = contacts;
-    render({ source: element, data: contacts, key: "object" });
+    const templates = queryElements({ element, prefix: "render" });
+    for (const template of templates) template.render?.(contacts);
     return contacts;
 }
 

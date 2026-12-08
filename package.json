@@ -30,7 +30,8 @@
   "main": "./src/index.js",
   "dependencies": {
     "@cocreate/actions": "^2.0.2",
-    "@cocreate/render": "^2.0.2"
+    "@cocreate/render": "^2.0.2",
+    "@cocreate/utils": "^2.0.3"
   },
   "devDependencies": {
     "@cocreate/webpack": "^2.0.2"
@@ -38,6 +39,7 @@
   "allowScripts": {
     "@cocreate/actions@1.27.0": true,
     "@cocreate/render@1.46.1": true,
+    "@cocreate/utils@1.42.2": true,
     "@cocreate/webpack@1.9.0": true
   }
 }
