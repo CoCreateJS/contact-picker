@@ -1,3 +1,10 @@
+## [1.0.2](https://github.com/CoCreateJS/contact-picker/compare/v1.0.1...v1.0.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* update CoCreate dependency ranges ([4339391](https://github.com/CoCreateJS/contact-picker/commit/4339391f50cd6639ebf6f8889a609f0b125e626b))
+
 ## [1.0.1](https://github.com/CoCreateJS/contact-picker/compare/v1.0.0...v1.0.1) (2026-12-10)
 
 
