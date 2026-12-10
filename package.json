@@ -29,12 +29,12 @@
   "homepage": "https://CoCreateJS.com/docs/contact-picker",
   "main": "./src/index.js",
   "dependencies": {
-    "@cocreate/actions": "^3.0.0",
-    "@cocreate/render": "^3.0.0",
-    "@cocreate/utils": "^3.0.0"
+    "@cocreate/actions": "^3.0.1",
+    "@cocreate/render": "^3.1.0",
+    "@cocreate/utils": "^3.1.0"
   },
   "devDependencies": {
-    "@cocreate/webpack": "^3.0.0"
+    "@cocreate/webpack": "^3.0.1"
   },
   "allowScripts": {
     "@cocreate/actions@1.27.0": true,
