@@ -1,6 +1,6 @@
 {
   "name": "@cocreate/contact-picker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Helpers for the browser Contact Picker API.",
   "keywords": [
     "contact-picker",

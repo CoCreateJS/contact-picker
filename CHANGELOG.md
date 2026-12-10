@@ -1,3 +1,10 @@
+## [1.0.1](https://github.com/CoCreateJS/contact-picker/compare/v1.0.0...v1.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([d570717](https://github.com/CoCreateJS/contact-picker/commit/d570717241d01977421f0910831571a3ab1080f8))
+
 # 1.0.0 (2026-12-04)
 
 
