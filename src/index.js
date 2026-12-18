@@ -1,4 +1,4 @@
-import Actions from "@cocreate/actions";
+import { actions as Actions } from "@cocreate/elements";
 import { queryElements } from "@cocreate/utils";
 import "@cocreate/render";
 

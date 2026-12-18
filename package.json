@@ -29,17 +29,17 @@
   "homepage": "https://CoCreateJS.com/docs/contact-picker",
   "main": "./src/index.js",
   "dependencies": {
-    "@cocreate/actions": "^3.0.2",
     "@cocreate/render": "^3.1.1",
-    "@cocreate/utils": "^3.2.0"
+    "@cocreate/utils": "^3.2.0",
+    "@cocreate/elements": "^3.1.1"
   },
   "devDependencies": {
     "@cocreate/webpack": "^3.0.2"
   },
   "allowScripts": {
-    "@cocreate/actions@1.27.0": true,
     "@cocreate/render@1.46.1": true,
     "@cocreate/utils@1.42.2": true,
-    "@cocreate/webpack@1.9.0": true
+    "@cocreate/webpack@1.9.0": true,
+    "@cocreate/elements@1.42.9": true
   }
 }
