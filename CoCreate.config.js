@@ -6,7 +6,6 @@ module.exports = {
         {
             array: "files",
             object: {
-                _id: "ccae8b65dcbc89d97022cd56",
                 name: "index.html",
                 path: "/docs/contact-picker",
                 pathname: "/docs/contact-picker/index.html",
